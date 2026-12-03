@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musiqalar olami — Bosh sahifa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barcha sahifalarda bir xil menyu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">Musiqalar <span>olami</span></span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link active" aria-current="page">Bosh sahifa</a>
+        <a href="katalog.html" class="nav-link">Musiqalar katalogi</a>
+        <a href="boglanish.html" class="nav-link">Bog'lanish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner bo'limi -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-banner">
+          <div class="hero-content">
+            <span class="badge">2026-yil • Haftaning eng sara xitlari</span>
+            <h1>Musiqalar olami — <span>qalbingiz ohangini</span> kashf eting</h1>
+            <p>
+              Eng mashhur milliy va zamonaviy qo'shiqlar, saralangan top musiqalar hamda
+              sevimli ijodkorlar haqidagi qiziqarli ma'lumotlar bitta platformada.
+            </p>
+            <div class="hero-actions">
+              <a href="katalog.html" class="btn btn-primary">Katalogni ko'rish</a>
+              <a href="#top-musiqalar" class="btn btn-secondary">Top musiqalar</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong>12</strong>
+                <span>Saralangan treklar</span>
+              </div>
+              <div class="stat-item">
+                <strong>6</strong>
+                <span>Musiqa janrlari</span>
+              </div>
+              <div class="stat-item">
+                <strong>4</strong>
+                <span>Mashhur ijodkor</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="vinyl-card">
+              <div class="vinyl-disc" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2">
+                  <path d="M9 18V5l12-2v13"></path>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <circle cx="18" cy="16" r="3"></circle>
+                </svg>
+              </div>
+              <h3>Hafta xiti: Toshkent oqshomi</h3>
+              <p>Dilshod Karimov • Pop</p>
+              <div class="equalizer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top musiqalar bo'limi -->
+    <section class="section" id="top-musiqalar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Top musiqalar</h2>
+            <p class="section-subtitle">Tinglovchilar orasida eng ko'p tinglanayotgan 6 ta mashhur tarona</p>
+          </div>
+          <a href="katalog.html" class="section-link">Barcha musiqalar &rarr;</a>
+        </div>
+
+        <div class="track-list">
+          <article class="track-card">
+            <span class="track-rank">01</span>
+            <div class="track-cover cover-1" aria-hidden="true">TO</div>
+            <div class="track-info">
+              <h3>Toshkent oqshomi</h3>
+              <p>Dilshod Karimov</p>
+              <div class="track-meta">
+                <span class="genre-tag">Pop</span>
+                <span>3:42</span>
+                <span>184K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Toshkent oqshomi" data-artist="Dilshod Karimov" data-notes="261.63,329.63,392.00,523.25" aria-label="Toshkent oqshomi musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-rank">02</span>
+            <div class="track-cover cover-2" aria-hidden="true">SS</div>
+            <div class="track-info">
+              <h3>Samarqand shamoli</h3>
+              <p>Madina Raximova</p>
+              <div class="track-meta">
+                <span class="genre-tag">Milliy</span>
+                <span>4:10</span>
+                <span>159K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Samarqand shamoli" data-artist="Madina Raximova" data-notes="293.66,349.23,440.00,587.33" aria-label="Samarqand shamoli musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-rank">03</span>
+            <div class="track-cover cover-3" aria-hidden="true">YT</div>
+            <div class="track-info">
+              <h3>Yulduzli tun</h3>
+              <p>Jasur Alimov</p>
+              <div class="track-meta">
+                <span class="genre-tag">Elektron</span>
+                <span>3:28</span>
+                <span>141K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Yulduzli tun" data-artist="Jasur Alimov" data-notes="246.94,311.13,369.99,493.88" aria-label="Yulduzli tun musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-rank">04</span>
+            <div class="track-cover cover-4" aria-hidden="true">OS</div>
+            <div class="track-info">
+              <h3>Oqshom sadolari</h3>
+              <p>Nilufar Azizova</p>
+              <div class="track-meta">
+                <span class="genre-tag">Klassika</span>
+                <span>4:55</span>
+                <span>127K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Oqshom sadolari" data-artist="Nilufar Azizova" data-notes="220.00,261.63,329.63,440.00" aria-label="Oqshom sadolari musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-rank">05</span>
+            <div class="track-cover cover-5" aria-hidden="true">US</div>
+            <div class="track-info">
+              <h3>Ufqlar sari</h3>
+              <p>Sardorbek &amp; Band</p>
+              <div class="track-meta">
+                <span class="genre-tag">Rock</span>
+                <span>3:54</span>
+                <span>113K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Ufqlar sari" data-artist="Sardorbek &amp; Band" data-notes="196.00,246.94,293.66,392.00" aria-label="Ufqlar sari musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-rank">06</span>
+            <div class="track-cover cover-6" aria-hidden="true">BM</div>
+            <div class="track-info">
+              <h3>Beshinchi mavsum</h3>
+              <p>Timur Flow</p>
+              <div class="track-meta">
+                <span class="genre-tag">Hip-Hop</span>
+                <span>3:16</span>
+                <span>98K tinglash</span>
+              </div>
+            </div>
+            <button type="button" class="play-btn" data-track="Beshinchi mavsum" data-artist="Timur Flow" data-notes="174.61,220.00,261.63,349.23" aria-label="Beshinchi mavsum musiqasini tinglash">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qo'shiqchilar haqida qisqacha bo'limi -->
+    <section class="section" id="qoshiqchilar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Qo'shiqchilar haqida qisqacha</h2>
+            <p class="section-subtitle">O'ziga xos ovozi va uslubi bilan ajralib turadigan mashhur ijodkorlar</p>
+          </div>
+          <a href="katalog.html" class="section-link">Treklarini ko'rish &rarr;</a>
+        </div>
+
+        <div class="artists-grid">
+          <article class="artist-card">
+            <div class="artist-avatar cover-1">DK</div>
+            <h3>Dilshod Karimov</h3>
+            <div class="artist-role">Pop ijrochisi</div>
+            <p class="artist-bio">
+              Zamonaviy shahar ohanglari va lirik matnlari bilan tanilgan xonanda. 2019-yildan beri
+              15 dan ortiq mashhur singl va 2 ta musiqiy albom taqdim etgan.
+            </p>
+            <div class="artist-footer">
+              <span>24 ta qo'shiq</span>
+              <a href="katalog.html?janr=Pop" class="section-link">Tinglash &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="artist-avatar cover-2">MR</div>
+            <h3>Madina Raximova</h3>
+            <div class="artist-role">Milliy va folk-pop</div>
+            <p class="artist-bio">
+              An'anaviy dutor va chang ohanglarini zamonaviy aranjirovka bilan uyg'unlashtirib,
+              tinglovchilarga iliq milliy ruh bag'ishlaydi.
+            </p>
+            <div class="artist-footer">
+              <span>18 ta qo'shiq</span>
+              <a href="katalog.html?janr=Milliy" class="section-link">Tinglash &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="artist-avatar cover-3">JA</div>
+            <h3>Jasur Alimov</h3>
+            <div class="artist-role">Elektron musiqa produseri</div>
+            <p class="artist-bio">
+              Tungi ritmlar va sintezator kompozitsiyalari ustasi. Uning treklari yoshlar
+              festivallarida va raqamli chartlarda yetakchi o'rinlarni egallaydi.
+            </p>
+            <div class="artist-footer">
+              <span>30 ta trek</span>
+              <a href="katalog.html?janr=Elektron" class="section-link">Tinglash &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="artist-avatar cover-4">NA</div>
+            <h3>Nilufar Azizova</h3>
+            <div class="artist-role">Klassik va neoklassika</div>
+            <p class="artist-bio">
+              Fortepiano va simfonik ohanglar muallifi. Uning sokin va chuqur ma'noli
+              kompozitsiyalari kino va teatr sahnalarida ham yangraydi.
+            </p>
+            <div class="artist-footer">
+              <span>14 ta asar</span>
+              <a href="katalog.html?janr=Klassika" class="section-link">Tinglash &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mini pleyer paneli -->
+  <div class="player-bar" id="playerBar" role="region" aria-label="Musiqa pleyeri">
+    <div class="player-inner">
+      <div class="player-track">
+        <div class="equalizer" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <div>
+          <strong id="playerTitle">Tanlanmagan</strong>
+          <span id="playerArtist">Musiqa ijro etish uchun tugmani bosing</span>
+        </div>
+      </div>
+      <div class="player-actions">
+        <button type="button" class="btn btn-secondary btn-sm" id="stopPlayerBtn">To'xtatish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barcha sahifalarda bir xil footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </span>
+            <span class="brand-text">Musiqalar <span>olami</span></span>
+          </a>
+          <p>
+            Eng sara o'zbek va jahon musiqalari, top xitlar hamda sevimli ijodkorlar
+            haqidagi ma'lumotlar jamlangan musiqiy portal.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="katalog.html">Musiqalar katalogi</a></li>
+            <li><a href="boglanish.html">Bog'lanish</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+998901234567">+998 (90) 123-45-67</a></li>
+            <li>Toshkent sh., Amir Temur ko'chasi, 108-uy</li>
+            <li><a href="mailto:info@musiqalarolami.uz">info@musiqalarolami.uz</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Musiqalar olami. Barcha huquqlar himoyalangan.</p>
+        <p>Musiqiy kayfiyat har bir kunda siz bilan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil menyu boshqaruvi
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    // Oddiy musiqiy namuna pleyeri (Web Audio API)
+    const playIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>';
+    const pauseIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>';
+
+    const playerBar = document.getElementById("playerBar");
+    const playerTitle = document.getElementById("playerTitle");
+    const playerArtist = document.getElementById("playerArtist");
+    const stopPlayerBtn = document.getElementById("stopPlayerBtn");
+    const playButtons = document.querySelectorAll(".play-btn");
+
+    let audioCtx = null;
+    let loopTimer = null;
+    let activeBtn = null;
+
+    function stopPlayback() {
+      if (loopTimer) {
+        clearInterval(loopTimer);
+        loopTimer = null;
+      }
+      if (activeBtn) {
+        activeBtn.classList.remove("playing");
+        activeBtn.innerHTML = playIcon;
+        activeBtn = null;
+      }
+      playerBar.classList.remove("visible");
+    }
+
+    function playNote(freq) {
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        audioCtx = new AudioContextClass();
+      }
+      if (audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "triangle";
+      osc.frequency.value = freq;
+
+      const now = audioCtx.currentTime;
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.09, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.45);
+    }
+
+    playButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (activeBtn === btn) {
+          stopPlayback();
+          return;
+        }
+        stopPlayback();
+
+        activeBtn = btn;
+        btn.classList.add("playing");
+        btn.innerHTML = pauseIcon;
+
+        playerTitle.textContent = btn.dataset.track;
+        playerArtist.textContent = btn.dataset.artist;
+        playerBar.classList.add("visible");
+
+        const notes = (btn.dataset.notes || "261.63,329.63,392.00,523.25").split(",").map(Number);
+        let index = 0;
+        playNote(notes[index]);
+        loopTimer = setInterval(() => {
+          index = (index + 1) % notes.length;
+          playNote(notes[index]);
+        }, 420);
+      });
+    });
+
+    stopPlayerBtn.addEventListener("click", stopPlayback);
+  </script>
+</body>
+</html>

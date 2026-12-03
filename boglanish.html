@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musiqalar olami — Bog'lanish</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barcha sahifalarda bir xil menyu -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+        </span>
+        <span class="brand-text">Musiqalar <span>olami</span></span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="katalog.html" class="nav-link">Musiqalar katalogi</a>
+        <a href="boglanish.html" class="nav-link active" aria-current="page">Bog'lanish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sahifa sarlavhasi -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-box">
+          <div>
+            <span class="badge">Aloqa markazi</span>
+            <h1>Biz bilan bog'laning</h1>
+            <p>
+              Yangi qo'shiq tavsiya qilmoqchimisiz yoki hamkorlik bo'yicha savolingiz bormi?
+              Telefon, manzil va xabar formasi orqali murojaat qiling.
+            </p>
+          </div>
+          <a href="katalog.html" class="btn btn-secondary">Musiqalar katalogi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telefon, manzil va xabar bo'limi -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="info-cards">
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Telefon raqamlar</h3>
+                <a href="tel:+998901234567">+998 (90) 123-45-67 (Asosiy)</a>
+                <a href="tel:+998712004589">+998 (71) 200-45-89 (Tahririyat)</a>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>Manzilimiz</h3>
+                <p>Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi, 108-uy</p>
+                <p>Mo'ljal: "Bodomzor" metro bekati yonida</p>
+              </div>
+            </article>
+
+            <article class="info-card">
+              <div class="info-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Elektron pochta va ish vaqti</h3>
+                <a href="mailto:info@musiqalarolami.uz">info@musiqalarolami.uz</a>
+                <p>Dushanba – Shanba: 09:00 – 19:00</p>
+              </div>
+            </article>
+
+            <div class="map-card">
+              <div class="map-preview">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff5c8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <strong>«Musiqalar olami» studiyasi</strong>
+                <span>Amir Temur ko'chasi, 108-uy • Toshkent</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h2>Xabar yuborish</h2>
+            <p>Savol, taklif yoki sevimli qo'shig'ingiz haqida xabar qoldiring.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Ismingiz</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    class="form-control"
+                    placeholder="Masalan: Azizbek"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="contactInfo">Telefon yoki Email</label>
+                  <input
+                    type="text"
+                    id="contactInfo"
+                    name="contactInfo"
+                    class="form-control"
+                    placeholder="+998 90 123 45 67"
+                    required
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Murojaat mavzusi</label>
+                <select id="topic" name="topic" class="form-control">
+                  <option value="Taklif">Umumiy savol yoki taklif</option>
+                  <option value="Yangi musiqa">Katalogga yangi musiqa qo'shish</option>
+                  <option value="Hamkorlik">Ijodiy hamkorlik</option>
+                  <option value="Texnik">Texnik yordam</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="messageText">Xabaringiz</label>
+                <textarea
+                  id="messageText"
+                  name="messageText"
+                  class="form-control"
+                  placeholder="Xabaringizni shu yerga yozing..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary">Xabarni yuborish</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barcha sahifalarda bir xil footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </span>
+            <span class="brand-text">Musiqalar <span>olami</span></span>
+          </a>
+          <p>
+            Eng sara o'zbek va jahon musiqalari, top xitlar hamda sevimli ijodkorlar
+            haqidagi ma'lumotlar jamlangan musiqiy portal.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Bosh sahifa</a></li>
+            <li><a href="katalog.html">Musiqalar katalogi</a></li>
+            <li><a href="boglanish.html">Bog'lanish</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Aloqa</h4>
+          <ul class="footer-contact">
+            <li><a href="tel:+998901234567">+998 (90) 123-45-67</a></li>
+            <li>Toshkent sh., Amir Temur ko'chasi, 108-uy</li>
+            <li><a href="mailto:info@musiqalarolami.uz">info@musiqalarolami.uz</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Musiqalar olami. Barcha huquqlar himoyalangan.</p>
+        <p>Musiqiy kayfiyat har bir kunda siz bilan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobil menyu boshqaruvi
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    // Xabar yuborish formasi tekshiruvi
+    const contactForm = document.getElementById("contactForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const contactInfo = document.getElementById("contactInfo").value.trim();
+      const messageText = document.getElementById("messageText").value.trim();
+
+      if (!fullName || !contactInfo || !messageText) {
+        formFeedback.className = "form-feedback error";
+        formFeedback.textContent = "Iltimos, ism, telefon/email va xabar maydonlarini to'ldiring.";
+        return;
+      }
+
+      formFeedback.className = "form-feedback success";
+      formFeedback.textContent = `Rahmat, ${fullName}! Xabaringiz muvaffaqiyatli yuborildi. Tez orada siz bilan bog'lanamiz.`;
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
